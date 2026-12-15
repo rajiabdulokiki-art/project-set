@@ -7,3 +7,5 @@
 script = ExtResource("1_yqjtg")
 
 [node name="LevelRoot" parent="." unique_id=1389635528 instance=ExtResource("2_yqjtg")]
+
+[node name="Camera2D" type="Camera2D" parent="LevelRoot" unique_id=1461053837]

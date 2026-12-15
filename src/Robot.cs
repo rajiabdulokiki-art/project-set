@@ -2,7 +2,7 @@ using Godot;
 using System;
 
 public partial class Robot : CharacterBody2D
-{
+{//iiiii
 	public const float Speed = 250.0f;
 	public const float JumpVelocity = -750.0f;
 	private AnimatedSprite2D _sprite;
@@ -38,7 +38,7 @@ public partial class Robot : CharacterBody2D
 		}
 
 		// Handle Jump.
-		if (Input.IsActionJustPressed("jump") && IsOnFloor())
+		if (Input.IsActionJustPressed("Stack") && IsOnFloor())
 		{
 			velocity.Y = JumpVelocity;
 		}

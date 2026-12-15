@@ -44,7 +44,7 @@ public partial class RobotLanSession : CanvasLayer
 
         receivePose = new Callable(this, nameof(ReceivePose));
         GDSync.ExposeFunction(receivePose);
-        GDSync.StartLocalMultiplayer();
+        GDSync.StartLocalMultiplayer(); 
     }
 
     private void BuildMenu()
